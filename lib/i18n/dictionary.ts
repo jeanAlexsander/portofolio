@@ -138,11 +138,11 @@ const id = {
   },
   footer: {
     tagline: "Portofolio Jean Alexsander Caesar",
-    builtWith: "Next.js · Tailwind · Supabase",
     rights: "Hak cipta dilindungi.",
     backToTop: "Ke atas",
     navigation: "Navigasi",
     elsewhere: "Tautan",
+    builtWith: "Dibuat dengan Next.js",
   },
   cv: {
     eyebrow: "CV",
@@ -315,11 +315,11 @@ const en: Dictionary = {
   },
   footer: {
     tagline: "Portfolio of Jean Alexsander Caesar",
-    builtWith: "Next.js · Tailwind · Supabase",
     rights: "All rights reserved.",
     backToTop: "Top",
     navigation: "Navigation",
     elsewhere: "Links",
+    builtWith: "Built with Next.js",
   },
   cv: {
     eyebrow: "CV",

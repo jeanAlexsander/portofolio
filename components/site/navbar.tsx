@@ -138,7 +138,7 @@ export function Navbar() {
                 aria-label={t.nav.menu}
                 aria-expanded={open}
                 aria-controls="mobile-menu"
-                className="inline-flex size-10 items-center justify-center rounded-xl border border-border bg-surface/70 text-foreground lg:hidden"
+                className="inline-flex size-11 items-center justify-center rounded-xl border border-border bg-surface/70 text-foreground lg:hidden"
               >
                 <Menu className="size-5" aria-hidden="true" />
               </button>
@@ -151,18 +151,18 @@ export function Navbar() {
         {open && (
           <motion.div
             id="mobile-menu"
-            className="fixed inset-0 z-[70] flex flex-col bg-background lg:hidden"
+            className="fixed inset-0 z-[70] flex flex-col overflow-y-auto overscroll-contain bg-background lg:hidden"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 0.2 }}
           >
-            <div className="container-page flex h-16 items-center justify-end">
+            <div className="container-page flex h-16 shrink-0 items-center justify-end">
               <button
                 type="button"
                 onClick={() => setOpen(false)}
                 aria-label={t.nav.close}
-                className="inline-flex size-10 items-center justify-center rounded-xl border border-border bg-surface text-foreground"
+                className="inline-flex size-11 items-center justify-center rounded-xl border border-border bg-surface text-foreground"
               >
                 <X className="size-5" aria-hidden="true" />
               </button>
@@ -170,7 +170,7 @@ export function Navbar() {
 
             <nav
               aria-label="Navigasi seluler"
-              className="container-page flex flex-1 flex-col justify-center gap-1"
+              className="container-page flex flex-1 flex-col justify-start gap-0.5 py-4 sm:justify-center sm:py-0"
             >
               {sections.map((section, index) => (
                 <motion.div
@@ -182,7 +182,7 @@ export function Navbar() {
                   <Link
                     href={`/#${section.id}`}
                     onClick={() => setOpen(false)}
-                    className="flex items-baseline gap-3 border-b border-border py-3.5 text-2xl font-semibold tracking-tight text-foreground"
+                    className="flex items-baseline gap-3 border-b border-border py-3 text-xl font-semibold tracking-tight text-foreground sm:py-3.5 sm:text-2xl"
                   >
                     <span className="font-mono text-[10px] text-accent">
                       0{index + 1}
@@ -193,7 +193,7 @@ export function Navbar() {
               ))}
             </nav>
 
-            <div className="container-page flex items-center justify-between gap-3 pb-8 pt-4">
+            <div className="container-page flex shrink-0 flex-wrap items-center justify-between gap-3 pb-8 pt-4">
               <div className="flex items-center gap-2">
                 <LanguageToggle compact />
                 <ThemeToggle compact />
@@ -201,7 +201,7 @@ export function Navbar() {
               <Link
                 href={siteConfig.cvPath}
                 onClick={() => setOpen(false)}
-                className="btn btn-primary"
+                className="btn btn-primary max-[359px]:w-full"
               >
                 <Download className="size-4" aria-hidden="true" />
                 {t.hero.downloadCv}

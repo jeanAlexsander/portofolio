@@ -17,9 +17,9 @@ export function CvView() {
   const { t, pick } = useI18n();
 
   return (
-    <div className="container-page py-8 print-page print:py-0">
+    <div className="container-page py-6 print-page sm:py-8 print:py-0">
       <div className="no-print mb-6 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
-        <Link href="/" className="btn btn-ghost">
+        <Link href="/" className="btn btn-ghost w-full sm:w-auto">
           <ArrowLeft className="size-4" aria-hidden="true" />
           {t.cv.back}
         </Link>
@@ -28,7 +28,7 @@ export function CvView() {
           <button
             type="button"
             onClick={() => window.print()}
-            className="btn btn-primary"
+            className="btn btn-primary w-full sm:w-auto"
           >
             <Printer className="size-4" aria-hidden="true" />
             {t.cv.print}
@@ -36,19 +36,19 @@ export function CvView() {
         </div>
       </div>
 
-      <article className="card mx-auto max-w-4xl p-7 md:p-10 print:max-w-none print:rounded-none print:border-0 print:p-0 print:shadow-none">
+      <article className="card mx-auto max-w-4xl p-4 sm:p-7 md:p-10 print:max-w-none print:rounded-none print:border-0 print:p-0 print:shadow-none">
         <header className="border-b border-border pb-6 print:border-neutral-300">
           <p className="font-mono text-[10px] uppercase tracking-[0.22em] text-muted print:text-neutral-500">
             {t.cv.eyebrow}
           </p>
-          <h1 className="mt-2 text-3xl font-semibold tracking-tight md:text-4xl">
+          <h1 className="mt-2 text-2xl font-semibold tracking-tight sm:text-3xl md:text-4xl">
             {profile.name}
           </h1>
           <p className="mt-1 text-sm font-medium text-accent print:text-neutral-700">
             {pick(profile.role)}
           </p>
 
-          <div className="mt-4 flex flex-wrap gap-x-4 gap-y-1.5 font-mono text-[11px] text-muted print:text-neutral-600">
+          <div className="mt-4 flex flex-wrap gap-x-4 gap-y-1.5 break-words font-mono text-[11px] text-muted print:text-neutral-600">
             <a href={`mailto:${siteConfig.email}`}>{siteConfig.email}</a>
             <span aria-hidden="true" className="print:hidden">
               ·
@@ -148,8 +148,11 @@ export function CvView() {
           </h2>
           <dl className="mt-3 space-y-1.5 text-sm">
             {skillGroups.map((group) => (
-              <div key={group.key} className="flex gap-2">
-                <dt className="w-28 shrink-0 text-xs font-medium text-muted print:text-neutral-600">
+              <div
+                key={group.key}
+                className="flex flex-col gap-0.5 sm:flex-row sm:gap-2"
+              >
+                <dt className="w-auto shrink-0 text-xs font-medium text-muted sm:w-28 print:text-neutral-600">
                   {t.skills.groups[group.key]}
                 </dt>
                 <dd className="text-muted print:text-neutral-700">

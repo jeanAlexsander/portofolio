@@ -39,7 +39,7 @@ export function ProjectCard({
         </span>
       </Link>
 
-      <div className="flex flex-1 flex-col gap-3 p-5">
+      <div className="flex flex-1 flex-col gap-3 p-4 sm:p-5">
         <div className="flex items-start justify-between gap-3">
           <h3 className="text-base font-semibold leading-snug tracking-tight">
             <Link
@@ -71,7 +71,7 @@ export function ProjectCard({
           )}
         </div>
 
-        <div className="flex items-center gap-4 border-t border-border pt-3 text-xs font-medium">
+        <div className="flex flex-wrap items-center gap-x-4 gap-y-2 border-t border-border pt-3 text-xs font-medium">
           {project.demo_url ? (
             <a
               href={project.demo_url}

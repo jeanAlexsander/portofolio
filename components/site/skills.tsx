@@ -25,12 +25,12 @@ export function Skills() {
           subtitle={t.skills.subtitle}
         />
 
-        <RevealList className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <RevealList className="grid gap-3 sm:grid-cols-2 sm:gap-4 lg:grid-cols-4">
           {skillGroups.map((group) => {
             const Icon = icons[group.key];
             return (
               <RevealItem key={group.key} className="h-full">
-                <div className="card group h-full p-5 transition-colors hover:border-accent/40">
+                <div className="card group h-full p-4 transition-colors hover:border-accent/40 sm:p-5">
                   <div className="flex items-center justify-between">
                     <span className="inline-flex size-9 items-center justify-center rounded-lg bg-accent-soft text-accent">
                       <Icon className="size-4" aria-hidden="true" />

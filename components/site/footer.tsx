@@ -24,8 +24,8 @@ export function Footer() {
 
   return (
     <footer className="no-print border-t border-border bg-surface/50">
-      <div className="container-page py-12 md:py-14">
-        <div className="grid gap-10 md:grid-cols-[1.4fr_1fr_1fr]">
+      <div className="container-page py-10 sm:py-12 md:py-14">
+        <div className="grid gap-8 sm:gap-10 md:grid-cols-[1.4fr_1fr_1fr]">
           <div>
             <Link
               href="/"
@@ -69,7 +69,7 @@ export function Footer() {
             <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-muted">
               {t.footer.navigation}
             </p>
-            <ul className="mt-3 space-y-2">
+            <ul className="mt-3 grid grid-cols-2 gap-x-4 gap-y-2 sm:block sm:space-y-2">
               {sections.map((section) => (
                 <li key={section.id}>
                   <Link
@@ -116,11 +116,11 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="mt-10 flex flex-col gap-3 border-t border-border pt-6 text-xs text-muted sm:flex-row sm:items-center sm:justify-between">
+        <div className="mt-8 flex flex-col gap-3 border-t border-border pt-6 text-xs text-muted sm:mt-10 sm:flex-row sm:items-center sm:justify-between">
           <p>
             © {year} {siteConfig.name}. {t.footer.rights}
           </p>
-          <div className="flex items-center gap-4">
+          <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
             <p>{t.footer.builtWith}</p>
             <a
               href="#home"

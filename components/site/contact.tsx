@@ -69,7 +69,7 @@ export function Contact({ formEnabled }: { formEnabled: boolean }) {
         />
 
         <div className="grid gap-6 lg:grid-cols-[0.85fr_1.15fr] lg:gap-8">
-          <div className="flex flex-col gap-3">
+          <div className="flex min-w-0 flex-col gap-3">
             {channels.map((channel) => {
               const Icon = channel.icon;
               return (
@@ -79,7 +79,7 @@ export function Contact({ formEnabled }: { formEnabled: boolean }) {
                   {...(channel.external
                     ? { target: "_blank", rel: "noreferrer noopener" }
                     : {})}
-                  className="card group flex items-center gap-4 p-4 transition-colors hover:border-accent/40"
+                  className="card group flex items-center gap-4 p-3.5 transition-colors hover:border-accent/40 sm:p-4"
                 >
                   <span className="inline-flex size-10 shrink-0 items-center justify-center rounded-xl bg-accent-soft text-accent">
                     <Icon className="size-4" aria-hidden="true" />
@@ -88,7 +88,7 @@ export function Contact({ formEnabled }: { formEnabled: boolean }) {
                     <span className="block font-mono text-[10px] uppercase tracking-[0.14em] text-muted">
                       {channel.label}
                     </span>
-                    <span className="mt-0.5 block truncate text-sm font-medium">
+                    <span className="mt-0.5 block break-words text-sm font-medium">
                       {channel.value}
                     </span>
                   </span>
@@ -110,7 +110,7 @@ export function Contact({ formEnabled }: { formEnabled: boolean }) {
           {formEnabled ? (
             <ContactForm />
           ) : (
-            <div className="card flex flex-col items-start justify-center gap-4 p-7">
+            <div className="card flex min-w-0 flex-col items-start justify-center gap-4 p-5 sm:p-7">
               <span className="inline-flex size-11 items-center justify-center rounded-xl bg-accent-soft text-accent">
                 <Send className="size-5" aria-hidden="true" />
               </span>

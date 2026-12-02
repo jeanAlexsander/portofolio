@@ -24,7 +24,7 @@ export function Education() {
 
         <div className="grid gap-5 lg:grid-cols-[1.15fr_0.85fr]">
           <Reveal className="h-full">
-            <div className="card flex h-full flex-col p-6 md:p-7">
+            <div className="card flex h-full flex-col p-5 sm:p-6 md:p-7">
               <div className="flex items-start justify-between gap-4">
                 <span className="inline-flex size-11 items-center justify-center rounded-xl bg-accent-soft text-accent">
                   <GraduationCap className="size-5" aria-hidden="true" />
@@ -44,7 +44,7 @@ export function Education() {
                 {pick(education.faculty)}
               </p>
 
-              <div className="mt-5 flex items-center gap-3 rounded-xl border border-border bg-surface-2/60 px-4 py-3">
+              <div className="mt-5 flex flex-wrap items-center gap-x-3 gap-y-1 rounded-xl border border-border bg-surface-2/60 px-4 py-3">
                 <span className="font-mono text-[10px] uppercase tracking-[0.14em] text-muted">
                   {t.education.gpa}
                 </span>
@@ -70,7 +70,7 @@ export function Education() {
 
           <div className="flex flex-col gap-5">
             <Reveal delay={0.05}>
-              <div className="card p-6">
+              <div className="card p-5 sm:p-6">
                 <div className="flex items-center gap-2.5">
                   <span className="inline-flex size-9 items-center justify-center rounded-lg bg-accent-soft text-accent">
                     <Award className="size-4" aria-hidden="true" />
@@ -84,7 +84,7 @@ export function Education() {
                   {certifications.map((certification) => (
                     <li
                       key={certification.title}
-                      className="flex items-start justify-between gap-4 py-3 first:pt-0 last:pb-0"
+                      className="flex flex-wrap items-start justify-between gap-x-4 gap-y-1 py-3 first:pt-0 last:pb-0"
                     >
                       <div>
                         <p className="text-sm font-medium leading-snug">
@@ -104,7 +104,7 @@ export function Education() {
             </Reveal>
 
             <Reveal delay={0.1}>
-              <div className="card p-6">
+              <div className="card p-5 sm:p-6">
                 <div className="flex items-center gap-2.5">
                   <span className="inline-flex size-9 items-center justify-center rounded-lg bg-accent-soft text-accent">
                     <Languages className="size-4" aria-hidden="true" />

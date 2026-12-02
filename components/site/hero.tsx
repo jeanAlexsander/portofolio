@@ -52,7 +52,7 @@ export function Hero() {
     <section
       id="home"
       ref={sectionRef}
-      className="relative overflow-hidden pb-16 pt-10 md:pb-24 md:pt-16"
+      className="relative overflow-hidden pb-12 pt-8 sm:pb-16 sm:pt-10 md:pb-24 md:pt-16"
     >
       <div
         aria-hidden="true"
@@ -63,7 +63,7 @@ export function Hero() {
         className="pointer-events-none absolute -top-24 left-1/2 -z-10 h-[420px] w-[720px] -translate-x-1/2 rounded-full bg-accent/15 blur-[120px]"
       />
 
-      <div className="container-page grid items-center gap-12 lg:grid-cols-[1fr_1.15fr] lg:gap-16">
+      <div className="container-page grid items-center gap-8 sm:gap-12 lg:grid-cols-[1fr_1.15fr] lg:gap-16">
         <motion.div
           variants={container}
           initial={reduceMotion ? false : "hidden"}
@@ -71,7 +71,7 @@ export function Hero() {
         >
           <motion.h1
             variants={item}
-            className="mt-2 text-4xl font-semibold leading-[1.05] tracking-tight sm:text-5xl lg:text-5xl"
+            className="mt-2 text-[clamp(1.75rem,8.5vw,2.25rem)] font-semibold leading-[1.08] tracking-tight sm:text-5xl sm:leading-[1.05] lg:text-5xl"
           >
             <TypewriterText
               key={locale}
@@ -82,15 +82,24 @@ export function Hero() {
             />
           </motion.h1>
 
-          <motion.div variants={item} className="mt-8 flex flex-wrap gap-3">
-            <Link href="#projects" className="btn btn-primary group">
+          <motion.div
+            variants={item}
+            className="mt-6 flex flex-wrap gap-3 sm:mt-8"
+          >
+            <Link
+              href="#projects"
+              className="btn btn-primary group max-[359px]:w-full"
+            >
               {t.hero.viewProjects}
               <ArrowRight
                 className="size-4 transition-transform group-hover:translate-x-0.5"
                 aria-hidden="true"
               />
             </Link>
-            <Link href={siteConfig.cvPath} className="btn btn-ghost">
+            <Link
+              href={siteConfig.cvPath}
+              className="btn btn-ghost max-[359px]:w-full"
+            >
               <Download className="size-4" aria-hidden="true" />
               {t.hero.downloadCv}
             </Link>
@@ -98,7 +107,7 @@ export function Hero() {
 
           <motion.div
             variants={item}
-            className="mt-8 flex items-center gap-4 text-muted"
+            className="mt-6 flex flex-wrap items-center gap-x-4 gap-y-2 text-muted sm:mt-8"
           >
             <span className="font-mono text-[10px] uppercase tracking-[0.18em]">
               {t.footer.elsewhere}
@@ -141,14 +150,14 @@ export function Hero() {
           transition={{ duration: 0.7, delay: 0.15, ease: "easeOut" }}
           className="relative mx-auto w-full max-w-xl lg:mx-0 lg:max-w-none"
         >
-          <div className="group relative overflow-hidden rounded-2xl border border-border bg-surface-2 shadow-[var(--shadow-lift)]">
+          <div className="group relative aspect-[4/5] overflow-hidden rounded-2xl border border-border bg-surface-2 shadow-[var(--shadow-lift)] sm:aspect-auto">
             <Image
               src="/images/jean1.jpg"
               alt={profile.name}
               width={2242}
               height={3986}
               sizes="(max-width: 768px) 100vw, 40vw"
-              className="h-auto w-full object-cover object-top transition-transform duration-500 ease-out group-hover:scale-[1.04] group-hover:brightness-105"
+              className="h-full w-full object-cover object-top transition-transform duration-500 ease-out group-hover:scale-[1.04] group-hover:brightness-105 sm:h-auto"
               priority
             />
           </div>

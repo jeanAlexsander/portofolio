@@ -60,11 +60,11 @@ export function Experience() {
             className="absolute bottom-2 left-[7px] top-2 w-px origin-top bg-accent"
           />
 
-          <ol className="space-y-8">
+          <ol className="space-y-6 sm:space-y-8">
             {experiences.map((experience) => {
               const Icon = typeIcon[experience.type];
               return (
-                <li key={experience.id} className="relative pl-9 md:pl-11">
+                <li key={experience.id} className="relative pl-7 sm:pl-9 md:pl-11">
                   <span
                     aria-hidden="true"
                     className="absolute left-0 top-5 flex size-[15px] items-center justify-center rounded-full border-2 border-accent bg-background"
@@ -73,7 +73,7 @@ export function Experience() {
                   </span>
 
                   <Reveal y={18}>
-                    <div className="card p-5 md:p-6">
+                    <div className="card p-4 sm:p-5 md:p-6">
                       <div className="flex flex-wrap items-center gap-2">
                         <span
                           className={cn(

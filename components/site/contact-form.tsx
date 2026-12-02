@@ -28,7 +28,7 @@ export function ContactForm() {
     <form
       ref={formRef}
       action={formAction}
-      className="card p-6 md:p-7"
+      className="card min-w-0 p-5 sm:p-6 md:p-7"
       noValidate
     >
       <div className="flex items-center justify-between gap-4">
@@ -134,7 +134,7 @@ export function ContactForm() {
         <button
           type="submit"
           disabled={pending}
-          className="btn btn-primary shrink-0 disabled:cursor-not-allowed disabled:opacity-70"
+          className="btn btn-primary w-full shrink-0 disabled:cursor-not-allowed disabled:opacity-70 sm:w-auto"
         >
           {pending ? (
             <Loader2 className="size-4 animate-spin" aria-hidden="true" />

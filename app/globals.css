@@ -56,6 +56,7 @@
     scroll-behavior: smooth;
     scroll-padding-top: 6rem;
     -webkit-tap-highlight-color: transparent;
+    overflow-x: clip;
   }
 
   body {
@@ -64,6 +65,7 @@
     font-family: var(--font-sans);
     -webkit-font-smoothing: antialiased;
     text-rendering: optimizeLegibility;
+    overflow-x: clip;
     transition: background-color 200ms ease, color 200ms ease;
   }
 
@@ -216,6 +218,31 @@
     outline: none;
     border-color: var(--accent);
     box-shadow: 0 0 0 3px var(--ring);
+  }
+
+  @media (max-width: 639px) {
+    .container-page {
+      padding-inline: 1rem;
+    }
+
+    .section {
+      padding-block: 3.25rem;
+    }
+
+    .btn {
+      min-height: 2.75rem;
+    }
+
+    /* Cegah iOS Safari memperbesar halaman saat input difokuskan. */
+    .input {
+      font-size: 1rem;
+    }
+
+    .chip {
+      max-width: 100%;
+      white-space: normal;
+      overflow-wrap: anywhere;
+    }
   }
 
   .prose-copy p + p {

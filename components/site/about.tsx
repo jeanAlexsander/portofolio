@@ -70,11 +70,11 @@ export function About() {
             </div>
           </Reveal>
 
-          <RevealList className="grid grid-cols-2 gap-4 self-start">
+          <RevealList className="grid grid-cols-2 gap-3 self-start sm:gap-4">
             {stats.map((stat) => (
               <RevealItem key={stat.label}>
-                <div className="card h-full p-5">
-                  <p className="text-3xl font-semibold tracking-tight text-foreground">
+                <div className="card h-full p-4 sm:p-5">
+                  <p className="text-2xl font-semibold tracking-tight text-foreground sm:text-3xl">
                     <CountUp value={stat.value} decimals={stat.decimals} />
                   </p>
                   <p className="mt-1.5 font-mono text-[10px] uppercase leading-relaxed tracking-[0.14em] text-muted">

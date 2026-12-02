@@ -51,7 +51,7 @@ export function ProjectGallery({
 
   return (
     <>
-      <div className="grid gap-3 sm:grid-cols-2 md:grid-cols-3">
+      <div className="grid grid-cols-2 gap-2 sm:gap-3 md:grid-cols-3">
         {images.map((image, index) => (
           <button
             key={image}
@@ -64,7 +64,7 @@ export function ProjectGallery({
               src={image}
               alt={`${title} — ${index + 1}`}
               fill
-              sizes="(min-width: 768px) 33vw, 100vw"
+              sizes="(min-width: 768px) 33vw, 50vw"
               className="object-cover transition-transform duration-500 group-hover:scale-105"
             />
           </button>
@@ -74,7 +74,7 @@ export function ProjectGallery({
       <AnimatePresence>
         {openIndex !== null && (
           <motion.div
-            className="fixed inset-0 z-[90] flex items-center justify-center bg-black/90 p-4 backdrop-blur-sm"
+            className="fixed inset-0 z-[90] flex items-center justify-center bg-black/90 p-3 backdrop-blur-sm sm:p-4"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
@@ -86,7 +86,7 @@ export function ProjectGallery({
             <button
               type="button"
               onClick={close}
-              className="absolute right-4 top-4 inline-flex size-10 items-center justify-center rounded-full bg-white/10 text-white transition-colors hover:bg-white/20"
+              className="absolute right-3 top-3 inline-flex size-11 items-center justify-center rounded-full bg-white/10 text-white transition-colors hover:bg-white/20 sm:right-4 sm:top-4"
               aria-label={t.common.close}
             >
               <X className="size-5" aria-hidden="true" />
@@ -114,7 +114,7 @@ export function ProjectGallery({
                     event.stopPropagation();
                     showPrevious();
                   }}
-                  className="absolute left-3 top-1/2 inline-flex size-10 -translate-y-1/2 items-center justify-center rounded-full bg-white/10 text-white transition-colors hover:bg-white/20 md:left-6"
+                  className="absolute left-2 top-1/2 inline-flex size-11 -translate-y-1/2 items-center justify-center rounded-full bg-white/10 text-white transition-colors hover:bg-white/20 sm:left-3 md:left-6"
                   aria-label={t.common.previous}
                 >
                   <ChevronLeft className="size-5" aria-hidden="true" />
@@ -125,7 +125,7 @@ export function ProjectGallery({
                     event.stopPropagation();
                     showNext();
                   }}
-                  className="absolute right-3 top-1/2 inline-flex size-10 -translate-y-1/2 items-center justify-center rounded-full bg-white/10 text-white transition-colors hover:bg-white/20 md:right-6"
+                  className="absolute right-2 top-1/2 inline-flex size-11 -translate-y-1/2 items-center justify-center rounded-full bg-white/10 text-white transition-colors hover:bg-white/20 sm:right-3 md:right-6"
                   aria-label={t.common.next}
                 >
                   <ChevronRight className="size-5" aria-hidden="true" />

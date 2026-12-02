@@ -34,7 +34,7 @@ export function ProjectDetail({
     .filter(Boolean);
 
   return (
-    <div className="container-page py-8 md:py-12">
+    <div className="container-page py-6 sm:py-8 md:py-12">
       <Link
         href="/#projects"
         className="inline-flex items-center gap-1.5 text-sm font-medium text-muted transition-colors hover:text-foreground"
@@ -55,7 +55,7 @@ export function ProjectDetail({
             <span className="chip">{t.projects.eyebrow}</span>
           </div>
 
-          <h1 className="mt-4 text-balance text-3xl font-semibold leading-tight tracking-tight md:text-[2.6rem]">
+          <h1 className="mt-4 text-balance text-[1.75rem] font-semibold leading-tight tracking-tight sm:text-3xl md:text-[2.6rem]">
             {title}
           </h1>
           <p className="mt-4 max-w-2xl text-[15px] leading-relaxed text-muted">
@@ -100,7 +100,7 @@ export function ProjectDetail({
           </div>
         </div>
 
-        <aside className="card h-fit p-5">
+        <aside className="card h-fit p-4 sm:p-5">
           <dl className="space-y-5">
             <div>
               <dt className="font-mono text-[10px] uppercase tracking-[0.14em] text-muted">
@@ -139,10 +139,10 @@ export function ProjectDetail({
         project={project}
         priority
         sizes="(min-width: 1100px) 1100px, 100vw"
-        className="mt-8 aspect-[16/9] w-full rounded-2xl border border-border md:mt-10"
+        className="mt-6 aspect-[4/3] w-full rounded-2xl border border-border sm:mt-8 sm:aspect-[16/9] md:mt-10"
       />
 
-      <div className="mt-10 grid gap-10 lg:grid-cols-[1fr_280px]">
+      <div className="mt-8 grid gap-8 sm:mt-10 sm:gap-10 lg:grid-cols-[1fr_280px]">
         <Reveal>
           <h2 className="font-mono text-[10px] uppercase tracking-[0.18em] text-accent">
             {locale === "id" ? "Tentang project" : "About the project"}
@@ -160,7 +160,7 @@ export function ProjectDetail({
           )}
         </Reveal>
 
-        <aside className="rounded-xl border border-dashed border-border p-5">
+        <aside className="rounded-xl border border-dashed border-border p-4 sm:p-5">
           <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-muted">
             {t.project.links}
           </p>
@@ -199,7 +199,7 @@ export function ProjectDetail({
       )}
 
       {others.length > 0 && (
-        <section className="mt-16">
+        <section className="mt-12 sm:mt-16">
           <h2 className="mb-6 text-xl font-semibold tracking-tight">
             {t.project.other}
           </h2>

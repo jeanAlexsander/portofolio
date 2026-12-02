@@ -20,7 +20,7 @@ export function SectionHeading({
   return (
     <Reveal
       className={cn(
-        "mb-10 flex flex-col gap-4 md:mb-12",
+        "mb-8 flex flex-col gap-3 sm:mb-10 sm:gap-4 md:mb-12",
         align === "center" && "items-center text-center",
         Boolean(action) && "md:flex-row md:items-end md:justify-between",
       )}

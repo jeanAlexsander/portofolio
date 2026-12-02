@@ -49,11 +49,11 @@ export function ProjectsSection({ projects }: { projects: Project[] }) {
         />
 
         <div
-          className="mb-8 flex flex-wrap items-center gap-2"
+          className="-mx-4 mb-8 flex items-center gap-2 overflow-x-auto px-4 pb-1 [scrollbar-width:none] sm:mx-0 sm:flex-wrap sm:overflow-visible sm:px-0 sm:pb-0 [&::-webkit-scrollbar]:hidden"
           role="group"
           aria-label={t.projects.filterLabel}
         >
-          <span className="mr-1 inline-flex items-center gap-1.5 font-mono text-[10px] uppercase tracking-wider text-muted">
+          <span className="mr-1 inline-flex shrink-0 items-center gap-1.5 font-mono text-[10px] uppercase tracking-wider text-muted">
             <Filter className="size-3.5" aria-hidden="true" />
             Filter
           </span>
@@ -62,7 +62,7 @@ export function ProjectsSection({ projects }: { projects: Project[] }) {
             onClick={() => setActiveTech("all")}
             aria-pressed={activeTech === "all"}
             className={cn(
-              "rounded-full border px-3 py-1.5 text-xs font-medium transition-colors",
+              "shrink-0 rounded-full border px-3 py-1.5 text-xs font-medium transition-colors",
               activeTech === "all"
                 ? "border-accent bg-accent text-accent-foreground"
                 : "border-border bg-surface text-muted hover:text-foreground",
@@ -77,7 +77,7 @@ export function ProjectsSection({ projects }: { projects: Project[] }) {
               onClick={() => setActiveTech(tech)}
               aria-pressed={activeTech === tech}
               className={cn(
-                "rounded-full border px-3 py-1.5 text-xs font-medium transition-colors",
+                "shrink-0 rounded-full border px-3 py-1.5 text-xs font-medium transition-colors",
                 activeTech === tech
                   ? "border-accent bg-accent text-accent-foreground"
                   : "border-border bg-surface text-muted hover:text-foreground",
