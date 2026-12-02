@@ -120,6 +120,10 @@ export function Navbar() {
             </nav>
 
             <div className="flex items-center gap-2">
+              <div className="md:hidden">
+                <ThemeToggle compact />
+              </div>
+
               <div className="hidden items-center gap-2 md:flex">
                 <LanguageToggle />
                 <ThemeToggle />

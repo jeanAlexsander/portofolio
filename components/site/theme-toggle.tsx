@@ -53,7 +53,7 @@ export function ThemeToggle({ compact = false }: { compact?: boolean }) {
         aria-haspopup="menu"
         className={cn(
           "inline-flex items-center justify-center rounded-xl border border-border bg-surface/70 text-foreground transition-colors hover:bg-surface-2",
-          compact ? "size-10" : "size-9",
+          compact ? "size-11" : "size-9",
         )}
       >
         {mounted ? (
@@ -71,7 +71,10 @@ export function ThemeToggle({ compact = false }: { compact?: boolean }) {
         <div
           role="menu"
           aria-label={t.theme.label}
-          className="absolute right-0 top-11 z-50 w-44 overflow-hidden rounded-xl border border-border bg-surface p-1 shadow-[var(--shadow-lift)]"
+          className={cn(
+            "absolute top-11 z-50 w-44 overflow-hidden rounded-xl border border-border bg-surface p-1 shadow-[var(--shadow-lift)]",
+            compact ? "left-0" : "right-0",
+          )}
         >
           <p className="px-3 py-1.5 font-mono text-[10px] uppercase tracking-widest text-muted">
             {t.theme.label}
